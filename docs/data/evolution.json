@@ -17,7 +17,7 @@
   "overfit_audit_status": "HISTORIC_TRIAL_FAMILY_INCOMPLETE",
   "paper_champion_present": false,
   "rank_instability_fraction": 0.757143,
-  "report_sha256": "fb122d0fcf07f6f0d7f297344ff7bbf2f470440a9c1d3002c503bd21a814eae4",
+  "report_sha256": "0a186edf56eb31254b684e490a94dcaf942581848ddede2921326382382897ee",
   "schema": "fx-aegis-self-evolve-1",
   "shadow_state": "NO_STATISTICALLY_SCREENED_CANDIDATE",
   "source_kind": "FRED_DAILY_REFERENCE_NON_EXECUTABLE",
