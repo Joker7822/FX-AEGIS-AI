@@ -1,6 +1,6 @@
 {
-  "created_at_utc": "2026-12-14T17:22:59.105457+00:00",
-  "git_revision": "605b01e0d5243e2a69c809d2d3df7195e6a12ebd",
+  "created_at_utc": "2026-12-15T21:39:34.386323+00:00",
+  "git_revision": "b71441498fb40edc63344d1fd2d5d811600736aa",
   "record": {
     "manifest": {
       "config": {
@@ -11,13 +11,13 @@
         "slow": 100,
         "spread_pips": 1.4
       },
-      "data_rows": 5024,
+      "data_rows": 5029,
       "engine_sha256": {
         "github_pipeline.py": "f43730adb7c4bf0d8b24de99412f1f2a831784ffa0a21cd960a631164c5e9fc5",
         "repro_lab.py": "e86b40e9721f1a4793d9bc0b0562a58d2b24b6ea714b3478268cf3af4d1dde59"
       },
       "first_observation": "2006-11-13",
-      "last_observation": "2026-12-04",
+      "last_observation": "2026-12-11",
       "model": "ema_cross_daily_reference_v1",
       "schema": "fx-aegis-repro-1",
       "seed": 42,
@@ -28,9 +28,9 @@
         "python": "3.11.18"
       },
       "source": {
-        "data_sha256": "9a823c5f4c08bdc9c4702ac89957ef6ffefaa3b363e961d8c3a8c707cb90d8ab",
+        "data_sha256": "458f10dafb8967fb2024205268df5760dc0b3bd232a1c198cd24af9fd099748d",
         "kind": "FRED_DAILY_REFERENCE_NON_EXECUTABLE",
-        "metadata_sha256": "3b53a8a8d025a0146f684e9c40605074538333b2fbedb5915cd9a808d7c504a2",
+        "metadata_sha256": "6d54b75c89fb128ba3713b36d5826c593f42b93eb8ec7344904fad886b1472bc",
         "source": "https://fred.stlouisfed.org/series/DEXJPUS"
       },
       "splits": [
@@ -56,19 +56,19 @@
       "disclaimer": "Historical FRED daily reference exercise, not an executable backtest or future-return forecast",
       "metrics": {
         "holdout": {
-          "end": "2026-12-04",
+          "end": "2026-12-11",
           "max_dd_pct": 4.896782,
-          "observations": 1481,
+          "observations": 1486,
           "position_changes": 14,
-          "return_pct": 6.53125,
+          "return_pct": 6.660586,
           "start": "2021-01-04"
         },
         "holdout_double_cost": {
-          "end": "2026-12-04",
+          "end": "2026-12-11",
           "max_dd_pct": 4.934316,
-          "observations": 1481,
+          "observations": 1486,
           "position_changes": 14,
-          "return_pct": 6.459226,
+          "return_pct": 6.588474,
           "start": "2021-01-04"
         },
         "train": {
@@ -91,5 +91,5 @@
       "schema": "fx-aegis-repro-1"
     }
   },
-  "record_sha256": "fb079174954e5429718709c7394d25adf0375d254f90af92bf0b895062b7107c"
+  "record_sha256": "13c68c0a7755e3a9a8eeba3ebbcfd80b11dd424558568829b7c558ba54b5d60e"
 }

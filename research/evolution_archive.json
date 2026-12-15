@@ -1,6 +1,6 @@
 {
-  "archive_sha256": "c5ef4869dd2e9fceb72fcb4d7df17151fa4f1f85e7d0cea60e042fc6184cb03b",
-  "candidate_evaluations_total": 212,
+  "archive_sha256": "1b0c4b9706f824e577f45506a1828ddf11bf2d3e37f5ac51ad2ed540f4cc9aff",
+  "candidate_evaluations_total": 269,
   "schema": "fx-aegis-self-evolve-1",
   "seed_mode": "weekly",
   "weekly_runs": [
@@ -71,6 +71,23 @@
       "seed": 202691,
       "source_sha256": "9a823c5f4c08bdc9c4702ac89957ef6ffefaa3b363e961d8c3a8c707cb90d8ab",
       "week_id": "2026-W49"
+    },
+    {
+      "best_gene": {
+        "allocation": 0.1,
+        "allow_short": true,
+        "family": "ema_cross",
+        "fast": 30,
+        "slow": 80,
+        "vol_cap_pct": 1.2,
+        "vol_window": 10
+      },
+      "best_score": -1.570205,
+      "eligible_count": 0,
+      "evaluated": 57,
+      "seed": 202692,
+      "source_sha256": "458f10dafb8967fb2024205268df5760dc0b3bd232a1c198cd24af9fd099748d",
+      "week_id": "2026-W50"
     }
   ]
 }
