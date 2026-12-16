@@ -1180,7 +1180,7 @@
   "schema": "fx-aegis-self-evolve-1",
   "search_window_end_exclusive": "2021-01-01",
   "seed_policy": "weekly",
-  "sha256": "b332a72b243fa512d689e3462b0a308bbf4aa4ecd4cceef50044ea79c801df41",
+  "sha256": "719ad3f8f5a91a94ce0f52e76dfb18d390b3cb897130b5150829510ed8d7db7d",
   "shadow": {
     "approved_for_live_trading": false,
     "state": "NO_STATISTICALLY_SCREENED_CANDIDATE"
@@ -1188,7 +1188,7 @@
   "source": {
     "data_sha256": "458f10dafb8967fb2024205268df5760dc0b3bd232a1c198cd24af9fd099748d",
     "kind": "FRED_DAILY_REFERENCE_NON_EXECUTABLE",
-    "metadata_sha256": "6d54b75c89fb128ba3713b36d5826c593f42b93eb8ec7344904fad886b1472bc",
+    "metadata_sha256": "265981ef04f0f3b4e1cc7e98362b6d32fe7c242f2a77267e06596c38a5d175a9",
     "source": "https://fred.stlouisfed.org/series/DEXJPUS"
   },
   "statistically_screened_count": 0,

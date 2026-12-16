@@ -1767,7 +1767,7 @@
     }
   },
   "random_seed": 42,
-  "report_sha256": "56684a77f113f93a0432e5237d2a5b5fb63b8de8670f350858ae95739d31dd4a",
+  "report_sha256": "08395d6f3cf03d3f2f2a986f24697e33138deb66d84a743d92c6060682a7a971",
   "research_gate_passed": false,
   "schema": "fx-aegis-repro-1",
   "selection_rule": "max validation_return_pct - 0.5 * validation_max_dd; training and validation only",
@@ -1779,7 +1779,7 @@
   "source": {
     "data_sha256": "458f10dafb8967fb2024205268df5760dc0b3bd232a1c198cd24af9fd099748d",
     "kind": "FRED_DAILY_REFERENCE_NON_EXECUTABLE",
-    "metadata_sha256": "6d54b75c89fb128ba3713b36d5826c593f42b93eb8ec7344904fad886b1472bc",
+    "metadata_sha256": "265981ef04f0f3b4e1cc7e98362b6d32fe7c242f2a77267e06596c38a5d175a9",
     "source": "https://fred.stlouisfed.org/series/DEXJPUS"
   },
   "splits": [
