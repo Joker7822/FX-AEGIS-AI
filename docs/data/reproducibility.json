@@ -2,9 +2,9 @@
   "approved_for_live_trading": false,
   "candidate_count": 48,
   "data_sha256": "458f10dafb8967fb2024205268df5760dc0b3bd232a1c198cd24af9fd099748d",
-  "record_sha256": "bc324d24a0d268df14f7949930fbbdf52f92dde6f7bc9d5ba30e3142cd40f8a2",
+  "record_sha256": "99f1d2b3b6b4ce3fc7458f66a7e0ef07ce0ecd3e36a66b521e6b1a730fc5e4a5",
   "research_gate_passed": false,
-  "scan_sha256": "ab29a16b3c81e3ffb297d34655e1e4820ae73251202b9107bce3ba3a8a77bc55",
+  "scan_sha256": "57f9188ada50c1516827d61c68b7a3e359bc113085c11d80c5a1d5aca6c5241a",
   "schema": "fx-aegis-repro-1",
   "selected_config": {
     "allocation": 0.25,

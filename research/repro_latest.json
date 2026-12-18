@@ -1,6 +1,6 @@
 {
-  "created_at_utc": "2026-12-17T08:25:43.498618+00:00",
-  "git_revision": "1d099bfaaef2855760bfae56cce9274ee16754be",
+  "created_at_utc": "2026-12-18T08:12:10.312502+00:00",
+  "git_revision": "2576714736286916d9432b3ce32a9a907b6ec095",
   "record": {
     "manifest": {
       "config": {
@@ -30,7 +30,7 @@
       "source": {
         "data_sha256": "458f10dafb8967fb2024205268df5760dc0b3bd232a1c198cd24af9fd099748d",
         "kind": "FRED_DAILY_REFERENCE_NON_EXECUTABLE",
-        "metadata_sha256": "cfc4ff78edd39da2acfe4b244a91c015a8692c93058227c7596952b058a17aaf",
+        "metadata_sha256": "39083f2c235e34d5571a2393560a606761a4b2a4fb33c77f987f40e614261698",
         "source": "https://fred.stlouisfed.org/series/DEXJPUS"
       },
       "splits": [
@@ -91,5 +91,5 @@
       "schema": "fx-aegis-repro-1"
     }
   },
-  "record_sha256": "bc324d24a0d268df14f7949930fbbdf52f92dde6f7bc9d5ba30e3142cd40f8a2"
+  "record_sha256": "99f1d2b3b6b4ce3fc7458f66a7e0ef07ce0ecd3e36a66b521e6b1a730fc5e4a5"
 }
