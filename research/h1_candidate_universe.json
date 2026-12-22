@@ -6,468 +6,396 @@
       "allow_short": false,
       "family": "close_breakout",
       "fast": 10,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "close_breakout",
-      "fast": 10,
-      "slow": 80,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "close_breakout",
-      "fast": 5,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 10,
       "slow": 100,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 100,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 100,
-      "vol_cap_pct": 1.2,
-      "vol_window": 40
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 200,
       "vol_cap_pct": 1.2,
       "vol_window": 10
     },
     {
       "allocation": 0.1,
       "allow_short": false,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 200,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 80,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 20,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
+      "family": "close_breakout",
       "fast": 20,
       "slow": 80,
-      "vol_cap_pct": 0.6,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 30,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 30,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 40,
-      "slow": 100,
       "vol_cap_pct": 1.2,
       "vol_window": 20
     },
     {
       "allocation": 0.1,
       "allow_short": false,
-      "family": "ema_slope",
-      "fast": 10,
-      "slow": 100,
-      "vol_cap_pct": 1.2,
-      "vol_window": 40
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_slope",
-      "fast": 10,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_slope",
-      "fast": 10,
-      "slow": 250,
-      "vol_cap_pct": 1.2,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_slope",
-      "fast": 10,
-      "slow": 80,
-      "vol_cap_pct": 0.6,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_slope",
-      "fast": 20,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": false,
-      "family": "ema_slope",
-      "fast": 5,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
       "family": "close_breakout",
       "fast": 30,
-      "slow": 80,
-      "vol_cap_pct": 0.6,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 100,
-      "vol_cap_pct": 1.2,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 100,
+      "slow": 150,
       "vol_cap_pct": 1.2,
       "vol_window": 20
     },
     {
       "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 200,
-      "vol_cap_pct": 0.6,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 250,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 80,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 30,
-      "slow": 200,
-      "vol_cap_pct": 2.0,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 30,
-      "slow": 250,
-      "vol_cap_pct": 2.0,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 30,
-      "slow": 80,
-      "vol_cap_pct": 0.6,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 30,
-      "slow": 80,
-      "vol_cap_pct": 1.2,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 30,
-      "slow": 80,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 5,
-      "slow": 100,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 5,
-      "slow": 80,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_slope",
-      "fast": 10,
-      "slow": 200,
-      "vol_cap_pct": 1.2,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.1,
-      "allow_short": true,
-      "family": "ema_slope",
-      "fast": 10,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.2,
       "allow_short": false,
-      "family": "ema_cross",
-      "fast": 30,
-      "slow": 80,
-      "vol_cap_pct": 1.2,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.2,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 50,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.2,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 50,
-      "slow": 80,
-      "vol_cap_pct": 0.6,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.2,
-      "allow_short": false,
-      "family": "ema_slope",
-      "fast": 15,
-      "slow": 100,
-      "vol_cap_pct": 2.0,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.2,
-      "allow_short": true,
-      "family": "close_breakout",
-      "fast": 10,
-      "slow": 100,
-      "vol_cap_pct": 1.2,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.2,
-      "allow_short": true,
       "family": "close_breakout",
       "fast": 50,
-      "slow": 250,
-      "vol_cap_pct": 2.0,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.2,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 80,
-      "vol_cap_pct": 2.0,
-      "vol_window": 10
-    },
-    {
-      "allocation": 0.25,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 10,
-      "slow": 100,
-      "vol_cap_pct": 1.2,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.25,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 15,
-      "slow": 100,
-      "vol_cap_pct": 2.0,
-      "vol_window": 20
-    },
-    {
-      "allocation": 0.25,
-      "allow_short": false,
-      "family": "ema_cross",
-      "fast": 20,
       "slow": 100,
       "vol_cap_pct": 0.6,
-      "vol_window": 40
+      "vol_window": 20
     },
     {
-      "allocation": 0.25,
+      "allocation": 0.1,
       "allow_short": false,
-      "family": "ema_cross",
+      "family": "close_breakout",
       "fast": 50,
-      "slow": 100,
+      "slow": 80,
       "vol_cap_pct": 1.2,
       "vol_window": 20
     },
     {
-      "allocation": 0.25,
+      "allocation": 0.1,
       "allow_short": false,
-      "family": "ema_cross",
+      "family": "close_breakout",
       "fast": 75,
       "slow": 100,
       "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 1.2,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 2.0,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 99.0,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 99.0,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 250,
+      "vol_cap_pct": 1.2,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 80,
+      "vol_cap_pct": 1.2,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 80,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_cross",
+      "fast": 10,
+      "slow": 100,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_cross",
+      "fast": 10,
+      "slow": 100,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_cross",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_cross",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_slope",
+      "fast": 10,
+      "slow": 100,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_slope",
+      "fast": 10,
+      "slow": 100,
+      "vol_cap_pct": 1.2,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_slope",
+      "fast": 15,
+      "slow": 100,
+      "vol_cap_pct": 0.6,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_slope",
+      "fast": 75,
+      "slow": 100,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_slope",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_slope",
+      "fast": 75,
+      "slow": 80,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": false,
+      "family": "ema_slope",
+      "fast": 75,
+      "slow": 80,
+      "vol_cap_pct": 99.0,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": true,
+      "family": "close_breakout",
+      "fast": 10,
+      "slow": 100,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": true,
+      "family": "close_breakout",
+      "fast": 10,
+      "slow": 100,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": true,
+      "family": "close_breakout",
+      "fast": 15,
+      "slow": 80,
+      "vol_cap_pct": 99.0,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": true,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": true,
+      "family": "ema_cross",
+      "fast": 10,
+      "slow": 100,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": true,
+      "family": "ema_cross",
+      "fast": 10,
+      "slow": 100,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": true,
+      "family": "ema_cross",
+      "fast": 15,
+      "slow": 100,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.1,
+      "allow_short": true,
+      "family": "ema_cross",
+      "fast": 75,
+      "slow": 250,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.2,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 1.2,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.2,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 99.0,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.2,
+      "allow_short": false,
+      "family": "ema_slope",
+      "fast": 15,
+      "slow": 100,
+      "vol_cap_pct": 2.0,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.2,
+      "allow_short": true,
+      "family": "ema_cross",
+      "fast": 40,
+      "slow": 250,
+      "vol_cap_pct": 0.6,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.2,
+      "allow_short": true,
+      "family": "ema_slope",
+      "fast": 40,
+      "slow": 100,
+      "vol_cap_pct": 1.2,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.25,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 20,
+      "slow": 150,
+      "vol_cap_pct": 99.0,
       "vol_window": 40
     },
     {
       "allocation": 0.25,
       "allow_short": false,
-      "family": "ema_slope",
-      "fast": 10,
-      "slow": 250,
-      "vol_cap_pct": 0.6,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 1.2,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.25,
+      "allow_short": false,
+      "family": "close_breakout",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
+    },
+    {
+      "allocation": 0.25,
+      "allow_short": false,
+      "family": "ema_cross",
+      "fast": 15,
+      "slow": 100,
+      "vol_cap_pct": 2.0,
       "vol_window": 20
     },
     {
       "allocation": 0.25,
       "allow_short": true,
       "family": "ema_cross",
-      "fast": 20,
-      "slow": 100,
-      "vol_cap_pct": 0.6,
-      "vol_window": 40
-    },
-    {
-      "allocation": 0.25,
-      "allow_short": true,
-      "family": "ema_cross",
-      "fast": 20,
-      "slow": 100,
-      "vol_cap_pct": 2.0,
-      "vol_window": 10
+      "fast": 5,
+      "slow": 80,
+      "vol_cap_pct": 1.2,
+      "vol_window": 20
     },
     {
       "allocation": 0.25,
@@ -482,42 +410,87 @@
       "allocation": 0.25,
       "allow_short": true,
       "family": "ema_slope",
-      "fast": 30,
+      "fast": 40,
       "slow": 80,
-      "vol_cap_pct": 2.0,
-      "vol_window": 20
+      "vol_cap_pct": 99.0,
+      "vol_window": 10
     },
     {
       "allocation": 0.3,
       "allow_short": false,
-      "family": "ema_slope",
-      "fast": 5,
-      "slow": 250,
-      "vol_cap_pct": 2.0,
-      "vol_window": 20
+      "family": "close_breakout",
+      "fast": 10,
+      "slow": 100,
+      "vol_cap_pct": 0.6,
+      "vol_window": 10
     },
     {
       "allocation": 0.3,
-      "allow_short": true,
+      "allow_short": false,
       "family": "close_breakout",
-      "fast": 15,
+      "fast": 10,
       "slow": 150,
       "vol_cap_pct": 0.6,
       "vol_window": 10
     },
     {
       "allocation": 0.3,
-      "allow_short": true,
+      "allow_short": false,
       "family": "ema_cross",
-      "fast": 10,
+      "fast": 15,
+      "slow": 150,
+      "vol_cap_pct": 0.6,
+      "vol_window": 40
+    },
+    {
+      "allocation": 0.3,
+      "allow_short": false,
+      "family": "ema_cross",
+      "fast": 15,
+      "slow": 80,
+      "vol_cap_pct": 0.6,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.3,
+      "allow_short": false,
+      "family": "ema_cross",
+      "fast": 20,
       "slow": 250,
       "vol_cap_pct": 1.2,
+      "vol_window": 40
+    },
+    {
+      "allocation": 0.3,
+      "allow_short": false,
+      "family": "ema_cross",
+      "fast": 75,
+      "slow": 150,
+      "vol_cap_pct": 0.6,
       "vol_window": 20
+    },
+    {
+      "allocation": 0.3,
+      "allow_short": true,
+      "family": "ema_cross",
+      "fast": 20,
+      "slow": 80,
+      "vol_cap_pct": 1.2,
+      "vol_window": 10
+    },
+    {
+      "allocation": 0.3,
+      "allow_short": true,
+      "family": "ema_cross",
+      "fast": 40,
+      "slow": 200,
+      "vol_cap_pct": 99.0,
+      "vol_window": 40
     }
   ],
-  "historical_trials_total": 269,
+  "historical_trials_total": 323,
   "paper_only": true,
-  "payload_sha256": "866714c4a7fdc2d4a731afbd95d175b04eb156b38c9f9c8f81d0f0653da1fca2",
+  "payload_sha256": "e820ee22e61f03de43cf445cf8a2cafd986bd0c82916db05497941da2c5eef60",
   "schema": "fx-aegis-h1-evolution-candidate-universe-v1",
   "selected_before": "2021-01-01",
   "selection_source_kind": "FRED_DAILY_REFERENCE_NON_EXECUTABLE"

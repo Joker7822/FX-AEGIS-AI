@@ -1,10 +1,10 @@
 {
   "approved_for_live_trading": false,
   "candidate_count": 48,
-  "data_sha256": "458f10dafb8967fb2024205268df5760dc0b3bd232a1c198cd24af9fd099748d",
-  "record_sha256": "99f1d2b3b6b4ce3fc7458f66a7e0ef07ce0ecd3e36a66b521e6b1a730fc5e4a5",
+  "data_sha256": "e54887d84d8db96d4afba6ffc7e96041299aa092c1993f714e048350fa9de737",
+  "record_sha256": "e547adb28a5673b827540612b61542414fd6ba93b076100741c9712de04f9778",
   "research_gate_passed": false,
-  "scan_sha256": "57f9188ada50c1516827d61c68b7a3e359bc113085c11d80c5a1d5aca6c5241a",
+  "scan_sha256": "3fa2ad46446392ca46b4417db26f2564f574d43e9a3e0e172abef378605e9f42",
   "schema": "fx-aegis-repro-1",
   "selected_config": {
     "allocation": 0.25,
@@ -15,11 +15,11 @@
     "spread_pips": 1.4
   },
   "selected_holdout": {
-    "end": "2026-12-11",
+    "end": "2026-12-18",
     "max_dd_pct": 3.543606,
-    "observations": 1486,
+    "observations": 1491,
     "position_changes": 13,
-    "return_pct": 9.560636,
+    "return_pct": 9.618539,
     "start": "2021-01-04"
   },
   "selected_validation": {

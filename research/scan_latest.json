@@ -1733,9 +1733,9 @@
   ],
   "data_range": [
     "2006-11-13",
-    "2026-12-11"
+    "2026-12-18"
   ],
-  "data_rows": 5029,
+  "data_rows": 5034,
   "engine_sha256": {
     "github_pipeline.py": "f43730adb7c4bf0d8b24de99412f1f2a831784ffa0a21cd960a631164c5e9fc5",
     "repro_lab.py": "e86b40e9721f1a4793d9bc0b0562a58d2b24b6ea714b3478268cf3af4d1dde59"
@@ -1750,24 +1750,24 @@
       "spread_pips": 1.4
     },
     "holdout": {
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "max_dd_pct": 3.543606,
-      "observations": 1486,
+      "observations": 1491,
       "position_changes": 13,
-      "return_pct": 9.560636,
+      "return_pct": 9.618539,
       "start": "2021-01-04"
     },
     "holdout_double_cost": {
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "max_dd_pct": 3.553537,
-      "observations": 1486,
+      "observations": 1491,
       "position_changes": 13,
-      "return_pct": 9.52542,
+      "return_pct": 9.583304,
       "start": "2021-01-04"
     }
   },
   "random_seed": 42,
-  "report_sha256": "57f9188ada50c1516827d61c68b7a3e359bc113085c11d80c5a1d5aca6c5241a",
+  "report_sha256": "3fa2ad46446392ca46b4417db26f2564f574d43e9a3e0e172abef378605e9f42",
   "research_gate_passed": false,
   "schema": "fx-aegis-repro-1",
   "selection_rule": "max validation_return_pct - 0.5 * validation_max_dd; training and validation only",
@@ -1777,9 +1777,9 @@
     "python": "3.11.18"
   },
   "source": {
-    "data_sha256": "458f10dafb8967fb2024205268df5760dc0b3bd232a1c198cd24af9fd099748d",
+    "data_sha256": "e54887d84d8db96d4afba6ffc7e96041299aa092c1993f714e048350fa9de737",
     "kind": "FRED_DAILY_REFERENCE_NON_EXECUTABLE",
-    "metadata_sha256": "39083f2c235e34d5571a2393560a606761a4b2a4fb33c77f987f40e614261698",
+    "metadata_sha256": "00bf8d89b386dcbef34b9bafe32303e784ea935956a032e8469fc8be23a74005",
     "source": "https://fred.stlouisfed.org/series/DEXJPUS"
   },
   "splits": [
